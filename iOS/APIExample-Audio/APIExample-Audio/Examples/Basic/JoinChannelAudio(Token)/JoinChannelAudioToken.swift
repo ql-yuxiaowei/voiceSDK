@@ -123,8 +123,6 @@ class JoinChannelAudioTokenEntry : BaseViewController
         navigationController?.pushViewController(newViewController, animated: true)
     }
 
-    // 调用青蓝后端 /push/startVoice 接口，拿到 appId / token / lisenseKey
-    // 跟 Android 的 VoiceApiService.startVoiceCall 对齐：Bearer 前缀 + /push 前缀路径
     private func startVoiceCall(authorization: String,
                                 uid: String,
                                 eqtTypeId: String,

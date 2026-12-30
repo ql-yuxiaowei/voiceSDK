@@ -2,11 +2,9 @@
 
 1、修改为你们的服务器地址
 
-![修改服务器地址](../../image/android1.png)
-
 2、填写用户授权token、设备eqtTypeId、设备uid
 
-![填写授权参数](../../image/android2.png)
+![填写授权参数](../../image/ios1.png)
 
  
 
